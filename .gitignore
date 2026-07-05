@@ -1,0 +1,12 @@
+# 민감 정보 — 절대 커밋 금지
+.env
+
+# 수집 데이터 (각자 PC에서 수집기가 새로 쌓음)
+mabi.db
+mabi.db-shm
+mabi.db-wal
+
+# 로그/캐시
+collector.log
+__pycache__/
+*.pyc
